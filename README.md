@@ -2,7 +2,7 @@
 
 ## GitHub Repository
 
-**Repository:** 
+**Repository:** https://github.com/srpriya551/gradio
 
 ## About the Project
 
@@ -46,16 +46,16 @@ pip install gradio
 
 ## How to Run
 
-Clone the repository:
+Clone the repository:https://github.com/srpriya551/gradio
 
 ```bash
-git clone 
+git clone https://github.com/srpriya551/gradio
 ```
 
 Navigate to the repository folder:
 
 ```bash
-cd YOUR_REPOSITORY_NAME
+cd https://github.com/srpriya551/gradio
 ```
 
 Run the calculator:
